@@ -1,0 +1,15 @@
+{
+  "id": "bc_rpg:fortress_then_kills",
+  "title": "Forteresse & purge",
+  "desc": "Trouvez une forteresse du Nether puis éliminez des ennemis à l'intérieur.",
+  "enlist": "solo",
+  "time_limit_seconds": 3600,
+  "steps": [
+    { "type": "structure", "structure": "minecraft:fortress", "dimension": "minecraft:the_nether", "title": "Trouver une forteresse", "step_time_limit_seconds": 1800 },
+    { "type": "kill", "targets": ["minecraft:blaze","minecraft:wither_skeleton","minecraft:magma_cube"], "count": 20, "context": {"structure":"minecraft:fortress"}, "title": "Éliminer 20 ennemis", "step_time_limit_seconds": 1800 }
+  ],
+  "reward": { "money": 500, "xp": 350, "items": [{"id":"minecraft:emerald","count":2}] },
+  "weight": 1.0,
+  "tags": ["nether","structure:fortress"]
+}
+

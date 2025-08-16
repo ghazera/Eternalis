@@ -1,0 +1,32 @@
+{
+  "itemGroup.bc_rpg": "Eternalis",
+
+  "msg.bc_rpg.money.balance": "Votre solde: %s ⛃",
+  "msg.bc_rpg.money.pay.self": "Vous ne pouvez pas vous payer vous-même.",
+  "msg.bc_rpg.money.error.nofunds": "Fonds insuffisants: %s requis.",
+  "msg.bc_rpg.money.pay.sent": "Vous avez envoyé %s ⛃ à %s.",
+  "msg.bc_rpg.money.pay.received": "Vous avez reçu %s ⛃ de %s.",
+  "msg.bc_rpg.money.admin.set": "Solde de %s défini à %s ⛃.",
+  "msg.bc_rpg.money.admin.set.notify": "Votre solde a été défini à %s ⛃.",
+  "msg.bc_rpg.money.admin.add": "Ajout de %s ⛃ à %s.",
+  "msg.bc_rpg.money.admin.add.notify": "On vous a ajouté %s ⛃.",
+  "msg.bc_rpg.money.admin.take": "Retrait de %s ⛃ à %s.",
+  "msg.bc_rpg.money.admin.take.notify": "On vous a retiré %s ⛃.",
+
+  "msg.bc_rpg.rank.setxp": "XP Etheriumy de %s défini à %s.",
+  "msg.bc_rpg.rank.addxp": "Ajout de %s Etheriumy à %s.",
+
+  "msg.bc_rpg.quest.accepted": "Quête acceptée: %s",
+  "msg.bc_rpg.quest.abandoned": "Quête abandonnée: %s",
+  "msg.bc_rpg.quest.claimed": "Récompense attribuée pour: %s",
+  "msg.bc_rpg.quest.already_done_rotation": "Déjà complétée dans cette rotation.",
+  "msg.bc_rpg.quest.too_many_active": "Trop de quêtes actives.",
+
+  "ui.bc_rpg.quests.title": "Quêtes",
+  "ui.bc_rpg.shop.title": "Boutique",
+
+  "key.categories.bc_rpg": "Eternalis",
+  "key.bc_rpg.open_quests": "Ouvrir Quêtes",
+  "key.bc_rpg.open_shop": "Ouvrir Boutique"
+}
+

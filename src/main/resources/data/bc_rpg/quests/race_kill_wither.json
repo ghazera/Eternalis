@@ -1,0 +1,15 @@
+{
+  "id": "bc_rpg:race_kill_wither",
+  "title": "Premier au Wither",
+  "desc": "Tuez le Wither en premier.",
+  "enlist": "solo",
+  "race": { "enabled": true, "winner_slots": 1, "grant_on": "claim" },
+  "time_limit_seconds": 7200,
+  "steps": [
+    { "type": "kill", "target": "minecraft:wither", "count": 1, "title": "Achever le Wither" }
+  ],
+  "reward": { "money": 3000, "xp": 2500, "items": [{"id":"minecraft:nether_star","count":1}] },
+  "weight": 1.0,
+  "tags": ["boss","nether"]
+}
+

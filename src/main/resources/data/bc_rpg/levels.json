@@ -1,0 +1,37 @@
+{
+  "levels": [
+    { "min_xp": 0,      "key": "neophyte",      "label_fr": "NÉOPHYTE",        "color_hex": "#8AA0FF" },
+    { "min_xp": 600,    "key": "errant",        "label_fr": "ERRANT",          "color_hex": "#7EC8FF" },
+    { "min_xp": 1500,   "key": "apprenti",      "label_fr": "APPRENTI",        "color_hex": "#5FD7FF" },
+    { "min_xp": 3000,   "key": "novice_abyss",  "label_fr": "NOVICE DES ABYSSES", "color_hex": "#4FE4D2" },
+    { "min_xp": 5000,   "key": "acolyte",       "label_fr": "ACOLYTE",         "color_hex": "#4FFF88" },
+    { "min_xp": 8000,   "key": "traqueur",      "label_fr": "TRAQUEUR D'OMBRES", "color_hex": "#7CFF5D" },
+    { "min_xp": 12000,  "key": "venateur",      "label_fr": "VÉNATEUR",        "color_hex": "#B7FF4E" },
+    { "min_xp": 17000,  "key": "occultiste",    "label_fr": "OCCULTISTE",      "color_hex": "#D9FF61" },
+    { "min_xp": 23000,  "key": "flamme_noire",  "label_fr": "FLAMME NOIRE",    "color_hex": "#FFD54F" },
+    { "min_xp": 30000,  "key": "veteran",       "label_fr": "VÉTÉRAN",         "color_hex": "#FFC14A" },
+
+    { "min_xp": 38000,  "key": "arcaniste",     "label_fr": "ARCANISTE",       "color_hex": "#FFB347" },
+    { "min_xp": 47000,  "key": "dompteur",      "label_fr": "DOMPTEUR DE CHAOS", "color_hex": "#FF9E3D" },
+    { "min_xp": 57000,  "key": "ombre_vorace",  "label_fr": "OMBRE VORACE",    "color_hex": "#FF8E66" },
+    { "min_xp": 68000,  "key": "marcheur",      "label_fr": "MARCHEUR DU VIDE", "gradient": ["#FF6A88","#FF99AC"] },
+    { "min_xp": 80000,  "key": "exorciste",     "label_fr": "EXORCISTE",       "color_hex": "#FF6A6A" },
+    { "min_xp": 94000,  "key": "sanguinaire",   "label_fr": "SANGUINAIRE",     "color_hex": "#FF5E57" },
+    { "min_xp": 110000, "key": "gouffre",       "label_fr": "HÉRAUT DU GOUFFRE", "gradient": ["#F93822","#FCA311"] },
+    { "min_xp": 128000, "key": "flamme_abyss",  "label_fr": "FLAMME ABYSSALE", "gradient": ["#FF4E50","#F9D423"] },
+    { "min_xp": 148000, "key": "sorcier_noir",  "label_fr": "SORCIER NOIR",    "color_hex": "#D96BFF" },
+    { "min_xp": 170000, "key": "seigneur_nuit", "label_fr": "SEIGNEUR DE NUIT","gradient": ["#A100FF","#119CFD"] },
+
+    { "min_xp": 194000, "key": "ravageur",      "label_fr": "RAVAGEUR",        "color_hex": "#9B00FF" },
+    { "min_xp": 220000, "key": "abysseal",      "label_fr": "ABYSSÉAL",        "gradient": ["#9B00FF","#00E5FF"] },
+    { "min_xp": 248000, "key": "maitre",        "label_fr": "MAÎTRE",          "color_hex": "#00E5FF" },
+    { "min_xp": 278000, "key": "archonte",      "label_fr": "ARCHONTE",        "color_hex": "#00FFC6" },
+    { "min_xp": 310000, "key": "avatar",        "label_fr": "AVATAR DU CHAOS", "gradient": ["#00FFC6","#F7FF00"] },
+    { "min_xp": 344000, "key": "tyran",         "label_fr": "TYRAN ÉCLOTTANT", "color_hex": "#F7FF00" },
+    { "min_xp": 380000, "key": "implorateur",   "label_fr": "IMPLORATEUR DU VIDE","color_hex": "#C8FF00" },
+    { "min_xp": 418000, "key": "apocalyptique", "label_fr": "APOCALYPTIQUE",   "gradient": ["#FF007A","#00D1FF"] },
+    { "min_xp": 458000, "key": "cataclysme",    "label_fr": "CATACLYSME",      "gradient": ["#FF512F","#DD2476"] },
+    { "min_xp": 500000, "key": "primordial",    "label_fr": "PRIMORDIAL",      "gradient": ["#F7971E","#FFD200"] }
+  ]
+}
+

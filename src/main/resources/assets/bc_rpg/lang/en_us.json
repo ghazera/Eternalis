@@ -1,0 +1,32 @@
+{
+  "itemGroup.bc_rpg": "Eternalis",
+
+  "msg.bc_rpg.money.balance": "Your balance: %s ⛃",
+  "msg.bc_rpg.money.pay.self": "You cannot pay yourself.",
+  "msg.bc_rpg.money.error.nofunds": "Insufficient funds: %s required.",
+  "msg.bc_rpg.money.pay.sent": "You sent %s ⛃ to %s.",
+  "msg.bc_rpg.money.pay.received": "You received %s ⛃ from %s.",
+  "msg.bc_rpg.money.admin.set": "%s balance set to %s ⛃.",
+  "msg.bc_rpg.money.admin.set.notify": "Your balance was set to %s ⛃.",
+  "msg.bc_rpg.money.admin.add": "Added %s ⛃ to %s.",
+  "msg.bc_rpg.money.admin.add.notify": "%s ⛃ has been added to your balance.",
+  "msg.bc_rpg.money.admin.take": "Took %s ⛃ from %s.",
+  "msg.bc_rpg.money.admin.take.notify": "%s ⛃ has been taken from your balance.",
+
+  "msg.bc_rpg.rank.setxp": "Set Etheriumy XP of %s to %s.",
+  "msg.bc_rpg.rank.addxp": "Added %s Etheriumy to %s.",
+
+  "msg.bc_rpg.quest.accepted": "Quest accepted: %s",
+  "msg.bc_rpg.quest.abandoned": "Quest abandoned: %s",
+  "msg.bc_rpg.quest.claimed": "Reward granted for: %s",
+  "msg.bc_rpg.quest.already_done_rotation": "Already completed in this rotation.",
+  "msg.bc_rpg.quest.too_many_active": "Too many active quests.",
+
+  "ui.bc_rpg.quests.title": "Quests",
+  "ui.bc_rpg.shop.title": "Shop",
+
+  "key.categories.bc_rpg": "Eternalis",
+  "key.bc_rpg.open_quests": "Open Quests",
+  "key.bc_rpg.open_shop": "Open Shop"
+}
+

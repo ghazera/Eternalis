@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[45,)"
+license="MIT"
+issueTrackerURL=""
+
+[[mods]]
+modId="bc_rpg"
+version="1.0.0"
+displayName="Eternalis"
+updateJSONURL=""
+displayURL=""
+logoFile=""
+credits="Created by your dev pair."
+authors="Eternalis Team"
+description='''Eternalis — Monnaie, quêtes, economy & RPG systems for 1.19.4.'''
+
+[[dependencies.bc_rpg]]
+modId="forge"
+mandatory=true
+versionRange="[45.0.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bc_rpg]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.19.4]"
+ordering="NONE"
+side="BOTH"
+

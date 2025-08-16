@@ -1,0 +1,8 @@
+{
+  "entries": [
+    { "id":"bc_rpg:food.apple", "title":"Pomme", "item":"minecraft:apple", "count":4, "price":20 },
+    { "id":"bc_rpg:gear.iron_sword", "title":"Épée en fer", "item":"minecraft:iron_sword", "count":1, "price":350 },
+    { "id":"bc_rpg:utility.torch_stack", "title":"Pile de torches", "item":"minecraft:torch", "count":16, "price":60 }
+  ]
+}
+

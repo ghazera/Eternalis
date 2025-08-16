@@ -1,0 +1,13 @@
+{
+  "id": "bc_rpg:find_dark_forest_timed",
+  "title": "Forêt sombre (chronométrée)",
+  "desc": "Atteignez le biome Forêt sombre avant la fin du temps imparti.",
+  "type": "biome",
+  "biome": "minecraft:dark_forest",
+  "time_limit_seconds": 900,
+  "enlist": "solo",
+  "reward": { "money": 120, "xp": 80 },
+  "weight": 1.3,
+  "tags": ["overworld","biome:jungle"]
+}
+
